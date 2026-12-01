@@ -1,0 +1,6 @@
+# Mac OS-skräpfiler
+.DS_Store
+
+# Eventuella lokala miljövariabler (bra vana att ignorera)
+.env
+.env.local
