@@ -4,8 +4,6 @@ En delad veckoplanerare för ett hushåll. Alla som bor ihop loggar in med sitt 
 
 Byggd i ren HTML, CSS och JavaScript med [Supabase](https://supabase.com) som backend (inloggning, databas, realtid och en Edge Function).
 
-**Live:** <https://affelino16.github.io/Veckoplanerare/> (kräver ett konto i hushållet för att logga in)
-
 ## Funktioner
 
 - **Veckovy:** bläddra mellan veckor (med veckonummer) eller hoppa tillbaka till denna vecka.
